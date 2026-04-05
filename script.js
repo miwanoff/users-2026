@@ -5,8 +5,22 @@ function check() {
 
   if (users.includes(user)) {
     alert("Ви увійшли в систему");
-  }
-  else{
+  } else {
     alert("Невірне ім'я користувача");
   }
+}
+
+function add() {
+  let user = prompt("Введіть ім'я користувача");
+  users.push(user);
+  alert("Користувач доданий в систему");
+}
+
+function show() {
+  //alert(users);
+  let str = "";
+  for (let i = 0; i < users.length; i++) {
+    str += users[i] + "\n";
+  }
+  alert(str);
 }
